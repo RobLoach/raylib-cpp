@@ -78,7 +78,7 @@ using raylib::RaylibException;
 using raylib::Rectangle;
 using raylib::RenderTexture;
 using raylib::RenderTexture2D;  // Alias for RenderTexture
-using raylib::RenderTexture2DUnmanaged;  // Alias for RenderTextureUnmanaged
+using raylib::RenderTexture2DUnmanaged;
 using raylib::RenderTextureUnmanaged;
 using raylib::Shader;
 using raylib::ShaderUnmanaged;
@@ -287,8 +287,8 @@ export {
     using RMesh = raylib::Mesh;
     using RMeshUnmanaged = raylib::MeshUnmanaged;
     using RModel = raylib::Model;
-    using RModelUnmanaged = raylib::ModelUnmanaged;
     using RModelAnimation = raylib::ModelAnimation;
+    using RModelUnmanaged = raylib::ModelUnmanaged;
     using RMusic = raylib::Music;
     using RMusicUnmanaged = raylib::MusicUnmanaged;
     using RRay = raylib::Ray;
@@ -297,8 +297,8 @@ export {
     using RRectangle = raylib::Rectangle;
     using RRenderTexture = raylib::RenderTexture;
     using RRenderTexture2D = raylib::RenderTexture2D;  // Alias for RenderTexture
+    using RRenderTexture2DUnmanaged = raylib::RenderTexture2DUnmanaged;
     using RRenderTextureUnmanaged = raylib::RenderTextureUnmanaged;
-    using RRenderTexture2DUnmanaged = raylib::RenderTexture2DUnmanaged;  // Alias for RenderTextureUnmanaged
     using RShader = raylib::Shader;
     using RShaderUnmanaged = raylib::ShaderUnmanaged;
     using RSound = raylib::Sound;
@@ -306,10 +306,10 @@ export {
     using RText = raylib::Text;
     using RTexture = raylib::Texture;
     using RTexture2D = raylib::Texture2D;  // Alias for Texture
-    using RTextureCubemap = raylib::TextureCubemap;  // Alias for Texture
-    using RTextureUnmanaged = raylib::TextureUnmanaged;
     using RTexture2DUnmanaged = raylib::Texture2DUnmanaged;  // Alias for TextureUnmanaged
+    using RTextureCubemap = raylib::TextureCubemap;  // Alias for Texture
     using RTextureCubemapUnmanaged = raylib::TextureCubemapUnmanaged;  // Alias for TextureUnmanaged
+    using RTextureUnmanaged = raylib::TextureUnmanaged;
     using RVector2 = raylib::Vector2;
     using RVector3 = raylib::Vector3;
     using RVector4 = raylib::Vector4;
